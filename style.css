@@ -1,0 +1,141 @@
+/* 1. General Styles */
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 2. Breaking News Ticker */
+.ticker-wrap {
+  background-color: #d61414;
+  color: white;
+  padding: 10px;
+  overflow: hidden;
+  font-weight: bold;
+}
+
+.ticker {
+  display: inline-block;
+  white-space: nowrap;
+  animation: tickerMove 15s linear infinite;
+}
+
+.ticker-item {
+  margin-right: 50px;
+}
+
+/* Ticker Animation */
+@keyframes tickerMove {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* 3. Header */
+header {
+  background-color: #0b2bad;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+/* 4. Navigation Bar */
+nav {
+  background-color: #333;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #555;
+}
+
+/* 5. Main Content */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+}
+
+/* 6. Hero Image */
+.main-feature img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* 7. Player Cards */
+.player-detailed-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.profile-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* 8. Stats Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #002147;
+  color: white;
+}
+
+/* 9. Footer */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
